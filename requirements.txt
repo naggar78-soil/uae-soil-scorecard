@@ -1,0 +1,7 @@
+# Pinned with upper bounds so a future major release can't silently break the
+# Streamlit Cloud deployment. Loosen deliberately, not by accident.
+streamlit>=1.32,<2.0      # number_input(value=None) needs >=1.32 (blank != 0)
+pandas>=2.0,<3.0
+pdfplumber>=0.11,<1.0     # primary PDF text extractor
+pypdf>=4.0,<6.0           # maintained successor to PyPDF2 (fallback extractor)
+plotly>=5.18,<7.0         # results gauge (app degrades to a progress bar if absent)

@@ -1,0 +1,14 @@
+# Streamlit runtime configuration.
+#
+# UAE data-residency: disable Streamlit's anonymous usage telemetry so no
+# usage pings leave the host. This does not transmit soil values either way,
+# but turning it off keeps the deployment free of outbound calls by default.
+[browser]
+gatherUsageStats = false
+
+[server]
+# Keep uploaded lab PDFs reasonable; raise only if a real report exceeds this.
+maxUploadSize = 25
+
+[theme]
+primaryColor = "#1F6E43"
